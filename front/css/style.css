@@ -1,0 +1,1520 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Great+Vibes&display=swap');
+body {
+    overflow-x: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 17vh;
+    /* imagem */
+    background-image: url('../assets/img/fundo-header.png');
+    background-size: cover;
+    /* corrigido */
+    background-position: center;
+    background-repeat: no-repeat;
+    /* leve efeito suave */
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* efeito de luz suave por cima */
+
+header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient( rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.1));
+    backdrop-filter: blur(2px);
+}
+
+
+/* degrade branco no bottom */
+
+header::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 60px;
+    background: linear-gradient( to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 1));
+    pointer-events: none;
+}
+
+
+/* título */
+
+header h1 {
+    position: relative;
+    text-align: center;
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.8rem;
+    font-weight: normal;
+    color: #2b6cb0;
+    /* azul suave */
+    letter-spacing: 1px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    position: relative;
+    text-align: center;
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    font-weight: normal;
+    color: #2b6cb0;
+    letter-spacing: 1px;
+    max-width: 800px;
+    padding: 0 20px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+/* aspas esquerda */
+
+header h1::before {
+    content: "“";
+    position: absolute;
+    left: -10px;
+    top: -20px;
+    font-size: 4rem;
+    color: rgba(43, 108, 176, 0.3);
+    font-family: serif;
+}
+
+.post-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.post-img {
+    width: auto;
+    max-width: 300px;
+    height: auto;
+    max-height: 250px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.post-content {
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+
+.post-content p {
+    margin-bottom: 15px;
+}
+
+.luz-card {
+    height: 450px !important;
+}
+
+
+/* aspas direita */
+
+header h1::after {
+    content: "”";
+    position: absolute;
+    right: -10px;
+    bottom: -20px;
+    font-size: 4rem;
+    color: rgba(43, 108, 176, 0.3);
+    font-family: serif;
+}
+
+
+/* Configurações Globais da Nav */
+
+
+/* Configurações Globais da Nav */
+
+.nav {
+    position: relative;
+    /* começa normal */
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: rgba(255, 255, 255, 0.804);
+    backdrop-filter: blur(1px) !important;
+    border-radius: 16px;
+    transition: all 0.3s ease;
+    z-index: 2000;
+}
+
+.nav-container {
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+}
+
+.logo {
+    height: 60px !important;
+    /* Ajustado para não esticar o container */
+    width: auto;
+    /* O filter acima é um exemplo para deixar a logo no azul que você usava, já que o fundo agora é branco */
+}
+
+
+/* Lista de Links */
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Estilização dos Links */
+
+.menu a {
+    text-decoration: none;
+    color: #1e293b;
+    /* Slate 800 - Texto escuro para contraste no branco */
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: none;
+    /* Letras normais são mais modernas que uppercase em navs flutuantes */
+    letter-spacing: -0.2px;
+    transition: color 0.3s ease;
+    padding: 8px 0;
+    position: relative;
+}
+
+
+/* Efeito Hover Moderno */
+
+.menu a:hover {
+    color: #2a91bb;
+    /* O azul original da sua marca */
+}
+
+
+/* Linha decorativa (Underline Slim) */
+
+.menu a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #2a91bb;
+    transition: width 0.3s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+
+/* Botão de Call to Action (Opcional - Estilo Apple/Google) */
+
+.nav-cta {
+    background-color: #1e293b;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: 500;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+.nav-cta:hover {
+    transform: scale(1.05);
+}
+
+
+/* LAYOUT PRINCIPAL */
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 80px auto 60px;
+    padding: 0 20px;
+}
+
+.nav.fixed {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    height: 70px;
+}
+
+.nav.fixed {
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+}
+
+.nav-container {
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 70px;
+}
+
+.logo {
+    height: 40px;
+    margin-right: 70px;
+    /* Ajustado para não esticar o container */
+    width: auto;
+    /* O filter acima é um exemplo para deixar a logo no azul que você usava, já que o fundo agora é branco */
+}
+
+
+/* Lista de Links */
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Estilização dos Links */
+
+.menu a {
+    text-decoration: none;
+    color: #1e293b;
+    /* Slate 800 - Texto escuro para contraste no branco */
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: none;
+    /* Letras normais são mais modernas que uppercase em navs flutuantes */
+    letter-spacing: -0.2px;
+    transition: color 0.3s ease;
+    padding: 8px 0;
+    position: relative;
+}
+
+
+/* Efeito Hover Moderno */
+
+.menu a:hover {
+    color: #2a91bb;
+    /* O azul original da sua marca */
+}
+
+
+/* Linha decorativa (Underline Slim) */
+
+.menu a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #2a91bb;
+    transition: width 0.3s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+
+/* Botão de Call to Action (Opcional - Estilo Apple/Google) */
+
+.nav-cta {
+    background-color: #1e293b;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: 500;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+.nav-cta:hover {
+    transform: scale(1.05);
+}
+
+
+/* LAYOUT PRINCIPAL */
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 80px auto 60px;
+    padding: 0 20px;
+}
+
+
+/* =========================
+   FEATURED ESTILO HERO
+========================= */
+
+.featured {
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+.featured {
+    width: 400px;
+    height: 500px !important;
+    margin: 0 auto;
+    position: relative;
+    /* centraliza */
+}
+
+
+/* BOTÃO SABER MAIS */
+
+.btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 16px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: 0.3s;
+}
+
+
+/* hover elegante */
+
+.btn:hover {
+    background: #2563eb;
+    border-color: #2563eb;
+    transform: translateY(-2px);
+}
+
+
+/* container da imagem */
+
+.featured-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4/5;
+    overflow: hidden;
+}
+
+
+/* imagem */
+
+.featured-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* overlay escuro (igual Instagram) */
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient( to top, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.3), transparent);
+}
+
+
+/* texto em cima da imagem */
+
+.featured-text {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    color: #fff;
+}
+
+
+/* tag azul */
+
+.tag {
+    display: inline-block;
+    background: #2563eb;
+    color: #fff;
+    font-size: 0.7rem;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+
+/* ASIDE */
+
+
+/* Sidebar Principal */
+
+.aside {
+    width: 100%;
+    max-width: 350px;
+    /* Largura padrão de sidebar */
+    background-color: #ffffff;
+    /* Fundo branco para contrastar com a nav */
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+}
+
+
+/* Título da Seção */
+
+.aside h4 {
+    color: #0f172a;
+    /* Mesmo azul da nav */
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #38bdf8;
+    /* Detalhe em azul claro */
+    display: inline-block;
+}
+
+
+/* Cards de Atividades */
+
+.aside-card {
+    background-color: #f8fafc;
+    border-left: 4px solid #38bdf8;
+    /* Indicador lateral */
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.aside-card:hover {
+    transform: translateX(5px);
+    background-color: #f1f5f9;
+}
+
+.aside-content p {
+    margin: 0;
+    color: #1e293b;
+    font-size: 1rem;
+}
+
+.aside-content span {
+    font-size: 0.85rem;
+    color: #64748b;
+    display: block;
+    margin-top: 4px;
+}
+
+
+/* Carrossel de Avisos */
+
+.aside-carousel {
+    position: relative;
+    margin-top: 30px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-track img {
+    width: 100%;
+    display: none;
+    /* Escondido por padrão, controlado pelo JS */
+    border-radius: 12px;
+    object-fit: cover;
+    aspect-ratio: 16/9;
+}
+
+.carousel-track img.active {
+    display: block;
+}
+
+
+/* Setas do Carrossel */
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(15, 23, 42, 0.6);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background 0.3s;
+    font-size: 12px;
+}
+
+.arrow:hover {
+    background: #0f172a;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+
+/* Indicadores (Bolinhas) */
+
+.carousel-dots {
+    text-align: center;
+    padding: 10px 0;
+    background: #fff;
+}
+
+.dot {
+    height: 8px;
+    width: 8px;
+    margin: 0 4px;
+    background-color: #cbd5e1;
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.dot.active {
+    background-color: #38bdf8;
+    width: 20px;
+    /* Estilo pílula para a ativa */
+    border-radius: 10px;
+}
+
+
+/* CARROSSEL */
+
+.aside-carousel {
+    margin-top: 20px;
+    border-radius: 14px;
+    overflow: hidden;
+    position: relative;
+    height: auto;
+    max-height: 30vh;
+}
+
+
+/* imagens */
+
+.carousel-track img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    /* mostra inteira */
+    background: #000;
+    /* evita fundo branco feio */
+    display: none;
+}
+
+.carousel-track img.active {
+    display: block;
+}
+
+
+/* setas */
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.4);
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.arrow:hover {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+
+/* bolinhas */
+
+
+/* Estilo do Footer */
+
+.footer {
+    background-color: #0f172a;
+    /* Mesmo Azul Escuro da Nav */
+    color: #f1f5f9;
+    padding: 60px 0 0 0;
+    margin-top: 50px;
+    font-family: 'Inter', sans-serif;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0 20px 40px 20px;
+    gap: 30px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 250px;
+}
+
+
+/* Logo e Descrição */
+
+.footer-logo {
+    height: 60px;
+    margin-bottom: 20px;
+    /* Torna a logo branca se for escura */
+}
+
+.footer-description {
+    line-height: 1.6;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.titulo {
+    text-align: center;
+    margin-top: 30px;
+}
+
+
+/* Títulos das Colunas */
+
+.footer-column h3 {
+    color: #38bdf8;
+    /* Azul claro para destaque */
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+/* Listas de Links */
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+    color: #94a3b8;
+    text-decoration: none;
+    transition: color 0.3s;
+    font-size: 0.95rem;
+}
+
+.footer-column ul li a:hover {
+    color: #ffffff;
+    padding-left: 5px;
+    /* Efeito de deslocamento suave */
+}
+
+
+/* Redes Sociais Simples */
+
+.social-links {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    background: #1e293b;
+    color: white;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #38bdf8;
+    transform: translateY(-3px);
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.social-links a {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    color: #e2e8f0;
+    transition: 0.3s ease;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    background: #38bdf8;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.icon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    color: #cbd5e1;
+}
+
+
+/* Copyright */
+
+.footer-bottom {
+    background-color: #020617;
+    /* Um tom ainda mais escuro para o fim */
+    padding: 20px 0;
+    text-align: center;
+    border-top: 1px solid #1e293b;
+}
+
+.footer-bottom p {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin: 0;
+}
+
+
+/* Responsividade */
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .social-links {
+        justify-content: center;
+    }
+}
+
+
+/* =========================
+   BLOG / MATÉRIAS
+========================= */
+
+.blog-section {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.blog-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+    font-weight: 700;
+    color: #1a202c;
+}
+
+
+/* GRID */
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+
+/* CARD PRINCIPAL */
+
+.blog-card {
+    background: #ffffff;
+    border-radius: 16px;
+    /* Bordas mais suaves */
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: 1px solid #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.blog-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    border-color: transparent;
+}
+
+
+/* IMAGEM */
+
+.blog-card img {
+    width: 100%;
+    height: 200px;
+    /* Um pouco mais alta para melhor impacto */
+    object-fit: cover;
+    display: block;
+}
+
+
+/* CONTEÚDO */
+
+.blog-content {
+    padding: 24px;
+    /* Mais respiro interno */
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    /* Garante que o conteúdo preencha o espaço */
+}
+
+.category {
+    font-size: 11px;
+    font-weight: 700;
+    color: #e53e3e;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.blog-content h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    line-height: 1.3;
+    color: #1a202c;
+    font-weight: 700;
+}
+
+.blog-content p {
+    font-size: 15px;
+    color: #4a5568;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    /* Limita a 3 linhas para manter padrão */
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.blog-content a,
+.blog-content button {
+    text-align: center;
+    background-color: #2563eb !important;
+    color: white;
+    font-weight: 600;
+    padding: 10px;
+}
+
+
+/* BOTÃO LER MAIS (FOOTER DO CARD) */
+
+.blog-footer {
+    padding: 0 24px 24px;
+    /* Alinhado com o padding do conteúdo */
+    text-align: center;
+    /* Centraliza o botão */
+}
+
+.blog-content a.read-more {
+    display: inline-block;
+    background-color: #3182ce;
+    color: #fff;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s;
+    width: 100%;
+    /* Opcional: botão largo fica ótimo em mobile */
+}
+
+.blog-content a.read-more:hover {
+    background-color: #2b6cb0;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(49, 130, 206, 0.3);
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1024px) {
+    .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================
+   SEÇÃO LIVRE / MENSAGEM DE LUZ
+========================= */
+
+.luz-section {
+    padding: 70px 20px;
+    background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+}
+
+.luz-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.luz-header {
+    max-width: 760px;
+    margin-bottom: 35px;
+}
+
+.luz-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: #e6f0ff;
+    color: #2b6cb0;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    margin-bottom: 14px;
+}
+
+.luz-header h2 {
+    font-size: 34px;
+    line-height: 1.2;
+    color: #1a202c;
+    margin-bottom: 14px;
+}
+
+.luz-header p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #4a5568;
+}
+
+.luz-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.9fr;
+    gap: 28px;
+    align-items: stretch;
+}
+
+.luz-texto,
+.luz-card {
+    background: #fff;
+    border: 1px solid #e9eef5;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(19, 44, 80, 0.06);
+}
+
+.luz-texto {
+    padding: 34px;
+}
+
+.luz-texto h3 {
+    font-size: 24px;
+    color: #1a202c;
+    margin-bottom: 14px;
+}
+
+.luz-texto p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #52606d;
+    margin-bottom: 16px;
+}
+
+.luz-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    padding: 14px 22px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2b6cb0, #63b3ed);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s ease;
+}
+
+.luz-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(43, 108, 176, 0.22);
+}
+
+.luz-card {
+    overflow: hidden;
+}
+
+.luz-card img {
+    width: 100%;
+    height: 260px;
+    display: block;
+}
+
+.luz-card-content {
+    padding: 22px;
+}
+
+.luz-card-content span {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    color: #805ad5;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    margin-bottom: 10px;
+}
+
+.luz-card-content h4 {
+    font-size: 22px;
+    line-height: 1.5;
+    color: #1a202c;
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    .luz-layout {
+        grid-template-columns: 1fr;
+    }
+    .luz-header h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 600px) {
+    .luz-section {
+        padding: 55px 16px;
+    }
+    .luz-texto {
+        padding: 24px;
+    }
+    .luz-card img {
+        height: 210px;
+    }
+    .luz-card-content h4 {
+        font-size: 19px;
+    }
+}
+
+.luz-texto p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #52606d;
+    margin-bottom: 14px;
+    white-space: pre-line;
+    /* respeita quebra de linha do cordel */
+}
+
+.cordel-texto-publico,
+.cordel-texto {
+    font-family: 'Georgia', serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #2d3748;
+    margin-top: 18px;
+    white-space: pre-wrap;
+}
+
+.cordel-texto-publico p,
+.cordel-texto-publico p:last-child,
+.cordel-texto p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================
+   EVANGELHO DO DIA
+========================= */
+
+.evangelho-section {
+    padding: 70px 20px;
+    background: #ffffff;
+}
+
+.evangelho-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.evangelho-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.evangelho-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: #f0f4ff;
+    color: #4c51bf;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.evangelho-header h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #1a202c;
+}
+
+.evangelho-header p {
+    color: #4a5568;
+    font-size: 16px;
+}
+
+
+/* CARD */
+
+.evangelho-card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 18px;
+    border: 1px solid #eaeef5;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.evangelho-card h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #2d3748;
+}
+
+.evangelho-trecho {
+    font-size: 20px;
+    font-style: italic;
+    color: #2b6cb0;
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+.evangelho-explicacao {
+    font-size: 16px;
+    color: #4a5568;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.evangelho-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.evangelho-btn {
+    background: #2b6cb0;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.evangelho-btn:hover {
+    background: #1a4f8a;
+}
+
+.cordel-texto-publico p {
+    margin: 0 0 0.2em 0 !important;
+}
+
+.mensagem-dia {
+    font-weight: 200 !important;
+    font-size: 23px;
+}
+
+
+/* =========================
+   📱 MOBILE FIRST AJUSTES
+========================= */
+
+
+/* HEADER */
+
+@media (max-width: 768px) {
+    header {
+        height: 20vh;
+        padding: 20px;
+    }
+    header h1 {
+        font-size: 1.8rem;
+        line-height: 1.3;
+    }
+    header h1::before,
+    header h1::after {
+        display: none;
+        /* remove aspas pra não poluir mobile */
+    }
+}
+
+
+/* =========================
+   📱 NAV RESPONSIVA
+========================= */
+
+@media (max-width: 768px) {
+    .nav {
+        width: 95%;
+        margin: 10px auto;
+        border-radius: 14px;
+    }
+    .nav-container {
+        padding: 0 15px;
+        height: 60px;
+        justify-content: space-between;
+    }
+    .logo {
+        height: 35px;
+        margin-right: 0;
+    }
+    /* MENU vira dropdown */
+    .menu.active {
+        display: flex;
+    }
+    .menu a {
+        font-size: 1rem;
+    }
+    /* BOTÃO HAMBURGER */
+    .menu-toggle {
+        display: block;
+        cursor: pointer;
+        font-size: 24px;
+    }
+    /* CTA some no mobile (opcional) */
+    .nav-cta {
+        display: none;
+    }
+}
+
+
+/* DESKTOP - esconder hamburger */
+
+.menu-toggle {
+    display: none;
+}
+
+
+/* =========================
+   📱 LAYOUT PRINCIPAL
+========================= */
+
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-top: 40px;
+    }
+    .aside {
+        max-width: 100%;
+    }
+}
+
+
+/* =========================
+   📱 FEATURED (imagem destaque)
+========================= */
+
+@media (max-width: 768px) {
+    .featured {
+        width: 100%;
+        height: auto !important;
+    }
+    .featured-image {
+        aspect-ratio: 4/3;
+    }
+    .featured-text h2 {
+        font-size: 1.2rem;
+    }
+}
+
+
+/* =========================
+   📱 BLOG GRID
+========================= */
+
+@media (max-width: 768px) {
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+    .blog-card img {
+        height: 200px;
+    }
+}
+
+
+/* =========================
+   📱 LUZ SECTION
+========================= */
+
+@media (max-width: 768px) {
+    .luz-layout {
+        grid-template-columns: 1fr;
+    }
+    .luz-header h2 {
+        font-size: 26px;
+    }
+}
+
+
+/* =========================
+   📱 EVANGELHO
+========================= */
+
+@media (max-width: 768px) {
+    .evangelho-card {
+        padding: 25px;
+    }
+    .evangelho-trecho {
+        font-size: 18px;
+    }
+}
+
+
+/* =========================
+   📱 FOOTER
+========================= */
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-column {
+        width: 100%;
+    }
+    .footer-column img {
+        display: block;
+        margin: 10px auto;
+    }
+    .contact-item {
+        text-align: center;
+        display: block;
+        margin: 0 auto;
+    }
+    .contact-item svg {
+        position: relative;
+        top: 30px;
+    }
+}
+
+
+/* =========================
+   📱 MENU LATERAL MOBILE (PRO)
+========================= */
+
+@media (max-width: 768px) {
+    .menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        /* começa escondido */
+        width: 75%;
+        height: 100vh;
+        background: #ffffff;
+        flex-direction: column;
+        padding: 80px 25px;
+        gap: 20px;
+        box-shadow: -10px 0 30px rgba(0, 0, 0, 0.1);
+        transition: right 0.3s ease;
+        z-index: 2000;
+    }
+    .menu.active {
+        right: 0;
+        /* entra na tela */
+    }
+    .menu a {
+        font-size: 1.1rem;
+        padding: 10px 0;
+    }
+    /* botão hamburger */
+    .menu-toggle {
+        display: block;
+        font-size: 26px;
+        cursor: pointer;
+        z-index: 2100;
+    }
+}
+
+
+/* overlay escuro */
+
+.menu-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(2px);
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+    z-index: 1500 !important;
+}
+
+.menu-overlay.active {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.menu {
+    z-index: 10000 !important;
+}

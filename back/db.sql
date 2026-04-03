@@ -1,0 +1,41 @@
+CREATE DATABASE seee;
+
+USE seee;
+
+-- BLOG
+CREATE TABLE blog (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    titulo VARCHAR(255),
+    categoria VARCHAR(100),
+    imagem TEXT,
+    conteudo LONGTEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- CORDEL
+CREATE TABLE cordel (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    titulo VARCHAR(255),
+    autor VARCHAR(150),
+    imagem TEXT,
+    texto LONGTEXT,
+    destaque TINYINT(1) DEFAULT 0,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- MENSAGEM DO DIA
+CREATE TABLE mensagem (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    texto TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- EVANGELHO
+CREATE TABLE evangelho (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    capitulo VARCHAR(255),
+    trecho LONGTEXT,
+    explicacao LONGTEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+

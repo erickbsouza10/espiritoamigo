@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - SEEE</title>
+
+    <link rel="stylesheet" href="../css/normalize.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>O que temos nós deixamos, o que somos nós levamos</h1>
+    </header>
+
+    <!-- NAV -->
+    <nav class="nav">
+        <div class="nav-container">
+            <img src="../assets/img/logo.png" class="logo">
+
+            <ul class="menu">
+                <li><a href="/">Início</a></li>
+                <li><a href="/#evangelho">Evangelho</a></li>
+                <li><a href="/#tratamento">Tratamento</a></li>
+                <li><a href="/#acolhimento">Acolhimento</a></li>
+            </ul>
+            <div class="menu-toggle">☰</div>
+
+        </div>
+    </nav>
+    <div class="menu-overlay"></div>
+
+    <section id="post-view" style="display:none;" class="post-view">
+        <div class="post-container">
+
+            <span id="post-categoria" class="category"></span>
+
+            <h1 id="post-titulo"></h1>
+
+            <p id="post-data" class="date"></p>
+
+            <img id="post-imagem" class="post-img">
+
+            <div id="post-conteudo" class="post-content"></div>
+
+        </div>
+    </section>
+    <!-- CONTEÚDO -->
+    <section class="blog-section">
+        <h2 class="blog-title">Todas as Publicações</h2>
+
+        <div class="blog-grid" id="blog-list"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <img src="../assets/img/logo.png" alt="SEEE logo" class="footer-logo">
+                <p class="footer-description">
+                    Sociedade de Estudos Espírita Esperancense. <br> "O que temos nós deixamos, o que somos nós levamos."
+                </p>
+
+                <div class="social-links">
+                    <a href="#" title="Facebook" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor" class="icon">
+                        <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99A10 10 0 0 0 22 12z"/>
+                    </svg>
+                    </a>
+
+                    <a href="#" title="Instagram" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="icon">
+                        <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <circle cx="17.5" cy="6.5" r="1"></circle>
+                    </svg>
+                    </a>
+
+                    <a href="#" title="YouTube" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" fill="currentColor" class="icon">
+                        <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.7 31.7 0 0 0 0 12a31.7 31.7 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.7 31.7 0 0 0 24 12a31.7 31.7 0 0 0-.5-5.8ZM9.75 15.5v-7l6 3.5-6 3.5Z"/>
+                    </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Navegação</h3>
+                <ul>
+                    <li><a href="#cafe">Café com Jesus</a></li>
+                    <li><a href="#evangelho">Evangelho Terapia</a></li>
+                    <li><a href="#tratamento">Tratamento Espiritual</a></li>
+                    <li><a href="#acolhimento">Acolhimento Fraterno</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contato</h3>
+
+                <p class="contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="icon">
+                    <path d="M12 21s-6-4.35-6-10a6 6 0 1 1 12 0c0 5.65-6 10-6 10z"></path>
+                    <circle cx="12" cy="11" r="2.5"></circle>
+                </svg> Rua Exemplo, 123 - Centro
+                </p>
+
+                <p class="contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="icon">
+                    <path d="M3 5h18v14H3z"></path>
+                    <path d="M3 7l9 6 9-6"></path>
+                </svg> contato@seee.org.br
+                </p>
+
+                <p class="contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="icon">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8 9.91a16 16 0 0 0 6.09 6.09l1.46-1.29a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"></path>
+                </svg> (83) 9999-9999
+                </p>
+
+                <p class="contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="icon">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="M12 7v5l3 2"></path>
+                </svg> Esperança - PB
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 SEEE - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPT -->
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const postId = params.get('id');
+
+        async function carregarPost() {
+            const res = await fetch(`/blog/${postId}`);
+            const post = await res.json();
+
+            document.getElementById('post-view').style.display = 'block';
+            document.querySelector('.blog-section').style.display = 'none';
+
+            document.getElementById('post-titulo').innerText = post.titulo;
+            document.getElementById('post-categoria').innerText = post.categoria;
+            document.getElementById('post-data').innerText = new Date(post.created_at).toLocaleDateString('pt-BR');
+
+            document.getElementById('post-imagem').src = post.imagem || '../assets/img/padrao.jpg';
+
+            // aqui mantém HTML do CKEditor
+            document.getElementById('post-conteudo').innerHTML = post.conteudo;
+        }
+
+        async function carregarTodosPosts() {
+            const res = await fetch('/blog');
+            const posts = await res.json();
+
+            const container = document.getElementById('blog-list');
+            container.innerHTML = '';
+
+            posts.forEach(post => {
+
+                const texto = post.conteudo
+                    .replace(/<[^>]+>/g, '')
+                    .substring(0, 150);
+
+                const html = `
+                <article class="blog-card">
+                    <img src="${post.imagem}" alt="">
+                    <div class="blog-content">
+                        <span class="category">${post.categoria}</span>
+                        <h3>${post.titulo}</h3>
+                        <p>${texto}...</p>
+                        <a href="./index.html?id=${post.id}">Ler mais →</a>
+                    </div>
+                </article>
+            `;
+
+                container.innerHTML += html;
+            });
+        }
+
+        // DECISÃO AUTOMÁTICA
+        if (postId) {
+            carregarPost();
+        } else {
+            carregarTodosPosts();
+        }
+        const toggle = document.querySelector('.menu-toggle');
+        const menu = document.querySelector('.menu');
+        const overlay = document.querySelector('.menu-overlay');
+
+        if (toggle) {
+            toggle.addEventListener('click', () => {
+                menu.classList.toggle('active');
+                overlay.classList.toggle('active');
+            });
+        }
+
+        if (overlay) {
+            overlay.addEventListener('click', () => {
+                menu.classList.remove('active');
+                overlay.classList.remove('active');
+            });
+        }
+    </script>
+
+</body>
+
+</html>
